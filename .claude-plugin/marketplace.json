@@ -1,0 +1,14 @@
+{
+  "name": "slclub-apple-skills",
+  "owner": {
+    "name": "SLClubAustria"
+  },
+  "description": "Apple design and motion skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "apple-design-skills",
+      "source": "./",
+      "description": "apple-design reviews UI against Apple's Human Interface Guidelines; apple-motion covers fluid, Apple-style motion and gestures for the web."
+    }
+  ]
+}
